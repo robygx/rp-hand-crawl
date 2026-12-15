@@ -1,0 +1,267 @@
+{
+  "baseline": [
+    0.53,
+    0.38,
+    1.6,
+    0.5,
+    "cross"
+  ],
+  "fast": [
+    0.42,
+    0.62,
+    0.8,
+    0.32,
+    "cross"
+  ],
+  "winner": [
+    0.72,
+    0.38,
+    1.6,
+    0.5,
+    "cross"
+  ],
+  "ranks": [
+    [
+      {
+        "n": 8,
+        "pass_n": 5,
+        "positive_n": 8,
+        "mean_speed": 0.6558311321175379,
+        "median_distance": 8.511735124391032,
+        "low_distance": 0.21103274550909518,
+        "median_abs_lateral": 1.5417377485687513,
+        "median_abs_yaw": 5.786011605939419,
+        "select_score": 0.405122575822798,
+        "material_reverse_n": 0,
+        "q25_distance": 2.136031416079639
+      },
+      [
+        0.72,
+        0.38,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 8,
+        "mean_speed": 0.23198656945369,
+        "median_distance": 1.5131347412512253,
+        "low_distance": 0.023065915338015542,
+        "median_abs_lateral": 0.35661198524025894,
+        "median_abs_yaw": 2.9330654469232993,
+        "select_score": 0.12696921281287424,
+        "material_reverse_n": 0,
+        "q25_distance": 0.6222718257571009
+      },
+      [
+        0.53,
+        0.38,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 7,
+        "mean_speed": 0.3390314905551568,
+        "median_distance": 2.896668068672036,
+        "low_distance": -0.13747370155510832,
+        "median_abs_lateral": 0.23405227232092923,
+        "median_abs_yaw": 6.026602335285276,
+        "select_score": 0.16145874655550987,
+        "material_reverse_n": 0,
+        "q25_distance": 0.42228150153309707
+      },
+      [
+        0.53,
+        0.5,
+        1.28,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 8,
+        "mean_speed": 0.23361190500753085,
+        "median_distance": 1.8798211934591136,
+        "low_distance": 0.3385991318908839,
+        "median_abs_lateral": 0.2893908630398221,
+        "median_abs_yaw": 2.043481076171904,
+        "select_score": 0.12262147710988093,
+        "material_reverse_n": 0,
+        "q25_distance": 0.419056604911323
+      },
+      [
+        0.53,
+        0.44,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 8,
+        "mean_speed": 0.23198660267095378,
+        "median_distance": 1.855642978261561,
+        "low_distance": 0.0953313638934506,
+        "median_abs_lateral": 0.25546518034126225,
+        "median_abs_yaw": 2.185746525038745,
+        "select_score": 0.11898003070801891,
+        "material_reverse_n": 0,
+        "q25_distance": 0.3433155260304788
+      },
+      [
+        0.53,
+        0.5,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 5,
+        "positive_n": 7,
+        "mean_speed": 0.4342076161059124,
+        "median_distance": 3.1752817702768397,
+        "low_distance": -0.36200123263923706,
+        "median_abs_lateral": 0.4249058259515796,
+        "median_abs_yaw": 10.366540827220934,
+        "select_score": 0.01429415364051061,
+        "material_reverse_n": 1,
+        "q25_distance": 1.0597609164833632
+      },
+      [
+        0.66,
+        0.32,
+        1.28,
+        0.56,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 5,
+        "positive_n": 5,
+        "mean_speed": 0.22235951242398785,
+        "median_distance": 1.8560228961573495,
+        "low_distance": -0.6421764810980278,
+        "median_abs_lateral": 0.5371592237376563,
+        "median_abs_yaw": 1.9852956404195643,
+        "select_score": 0.1476412260965384,
+        "material_reverse_n": 1,
+        "q25_distance": -0.042573221672425554
+      },
+      [
+        0.72,
+        0.62,
+        2.56,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 7,
+        "mean_speed": 0.3807854309650565,
+        "median_distance": 3.3446459613069908,
+        "low_distance": -0.27563579882610145,
+        "median_abs_lateral": 0.13932920860854975,
+        "median_abs_yaw": 6.653838158205804,
+        "select_score": 0.18781613985195147,
+        "material_reverse_n": 1,
+        "q25_distance": 0.5510690646818702
+      },
+      [
+        0.53,
+        0.62,
+        1.28,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 7,
+        "mean_speed": 0.09830722536661055,
+        "median_distance": 0.8920946357550376,
+        "low_distance": -0.9845071235221544,
+        "median_abs_lateral": 0.2533288132755475,
+        "median_abs_yaw": 3.2845309216989147,
+        "select_score": 0.06104048670432513,
+        "material_reverse_n": 1,
+        "q25_distance": 0.29919565214746396
+      },
+      [
+        0.59,
+        0.44,
+        2.56,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 4,
+        "positive_n": 6,
+        "mean_speed": 0.06595877945006312,
+        "median_distance": 0.5580978667609506,
+        "low_distance": -0.7431195775888059,
+        "median_abs_lateral": 0.24310676916751325,
+        "median_abs_yaw": 3.446633046481754,
+        "select_score": 0.026609669408442168,
+        "material_reverse_n": 1,
+        "q25_distance": 0.03881208373980604
+      },
+      [
+        0.53,
+        0.5,
+        2.56,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 8,
+        "pass_n": 3,
+        "positive_n": 3,
+        "mean_speed": 0.3222507145813743,
+        "median_distance": -0.22411664969397085,
+        "low_distance": -0.46072311587319503,
+        "median_abs_lateral": 0.17848334718048192,
+        "median_abs_yaw": 8.045449136794389,
+        "select_score": 0.11042329298052797,
+        "material_reverse_n": 5,
+        "q25_distance": -0.4003253433688545
+      },
+      [
+        0.42,
+        0.62,
+        0.8,
+        0.32,
+        "cross"
+      ]
+    ]
+  ]
+}

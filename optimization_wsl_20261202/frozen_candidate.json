@@ -1,0 +1,258 @@
+{
+  "winner": [
+    0.42,
+    0.62,
+    0.8,
+    0.32,
+    "cross"
+  ],
+  "baseline": [
+    0.53,
+    0.38,
+    1.6,
+    0.5,
+    "cross"
+  ],
+  "rank": [
+    [
+      {
+        "n": 5,
+        "pass_n": 4,
+        "positive_n": 4,
+        "mean_speed": 0.6386379169325842,
+        "median_distance": 9.88622523272677,
+        "low_distance": -0.21897922616184126,
+        "median_abs_lateral": 1.728456437315832,
+        "median_abs_yaw": 4.783419663728827,
+        "select_score": 0.525607965079381
+      },
+      [
+        0.42,
+        0.62,
+        0.8,
+        0.32,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 4,
+        "positive_n": 5,
+        "mean_speed": 0.4205487258459641,
+        "median_distance": 6.034801667135011,
+        "low_distance": 0.3047225401918155,
+        "median_abs_lateral": 0.4063284962234811,
+        "median_abs_yaw": 4.186664887216975,
+        "select_score": 0.3971970770155548
+      },
+      [
+        0.64,
+        0.38,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 4,
+        "positive_n": 5,
+        "mean_speed": 0.42157818495640126,
+        "median_distance": 6.0931950826569725,
+        "low_distance": 0.13917402208599092,
+        "median_abs_lateral": 0.36339648696270344,
+        "median_abs_yaw": 4.42579478164638,
+        "select_score": 0.39276832881062995
+      },
+      [
+        0.68,
+        0.38,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 3,
+        "positive_n": 5,
+        "mean_speed": 0.9793117990695581,
+        "median_distance": 10.440101947170472,
+        "low_distance": 0.4074984449355632,
+        "median_abs_lateral": 1.760871348929432,
+        "median_abs_yaw": 5.321740656754938,
+        "select_score": 0.7842544933821436
+      },
+      [
+        0.68,
+        0.38,
+        0.8,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 3,
+        "positive_n": 5,
+        "mean_speed": 0.46418666798332053,
+        "median_distance": 7.335315929535676,
+        "low_distance": 0.3821086336577362,
+        "median_abs_lateral": 0.2280353494608429,
+        "median_abs_yaw": 7.975962770404044,
+        "select_score": 0.39443632951423796
+      },
+      [
+        0.42,
+        0.62,
+        0.8,
+        0.68,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 3,
+        "positive_n": 5,
+        "mean_speed": 0.30055245807648434,
+        "median_distance": 5.369649421766785,
+        "low_distance": 0.5968793332044385,
+        "median_abs_lateral": 0.9637131683364301,
+        "median_abs_yaw": 0.2636657764489727,
+        "select_score": 0.24450977504422208
+      },
+      [
+        0.53,
+        0.38,
+        1.6,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 3,
+        "positive_n": 5,
+        "mean_speed": 0.34623473408475836,
+        "median_distance": 6.30443339765492,
+        "low_distance": 0.25624732510695764,
+        "median_abs_lateral": 0.5262173861188624,
+        "median_abs_yaw": 6.326087099932228,
+        "select_score": 0.21720705251824524
+      },
+      [
+        0.53,
+        0.26,
+        1.28,
+        0.32,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 3,
+        "positive_n": 4,
+        "mean_speed": 0.06191084952779684,
+        "median_distance": 1.1355510767956116,
+        "low_distance": -0.6485790192404993,
+        "median_abs_lateral": 0.4479669517474227,
+        "median_abs_yaw": 1.2392481571906102,
+        "select_score": 0.08234248008988371
+      },
+      [
+        0.68,
+        0.38,
+        2.56,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 2,
+        "positive_n": 4,
+        "mean_speed": 0.09090721355250087,
+        "median_distance": 0.6748578521626123,
+        "low_distance": -0.3217385425479583,
+        "median_abs_lateral": 0.13570488256938637,
+        "median_abs_yaw": 1.4642357772354821,
+        "select_score": 0.09676122677055751
+      },
+      [
+        0.53,
+        0.62,
+        2.56,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 2,
+        "positive_n": 5,
+        "mean_speed": 0.6053587903673445,
+        "median_distance": 7.1581352337359405,
+        "low_distance": 0.32179378162869976,
+        "median_abs_lateral": 1.854850795982373,
+        "median_abs_yaw": 7.911950404374177,
+        "select_score": -0.004921290931049926
+      },
+      [
+        0.68,
+        0.38,
+        1.28,
+        0.5,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 2,
+        "positive_n": 4,
+        "mean_speed": 0.7510603729298648,
+        "median_distance": 7.158622827682702,
+        "low_distance": -2.3590456562026487,
+        "median_abs_lateral": 0.692287565564383,
+        "median_abs_yaw": 7.034055546176697,
+        "select_score": -0.07285294671993606
+      },
+      [
+        0.64,
+        0.38,
+        0.8,
+        0.32,
+        "cross"
+      ]
+    ],
+    [
+      {
+        "n": 5,
+        "pass_n": 0,
+        "positive_n": 2,
+        "mean_speed": 0.2834296789398172,
+        "median_distance": -0.15750927798369843,
+        "low_distance": -1.4088877229148862,
+        "median_abs_lateral": 3.5274536190055037,
+        "median_abs_yaw": 9.209254916648506,
+        "select_score": 0.05857519234132451
+      },
+      [
+        0.75,
+        0.38,
+        1.28,
+        0.68,
+        "wave"
+      ]
+    ]
+  ]
+}

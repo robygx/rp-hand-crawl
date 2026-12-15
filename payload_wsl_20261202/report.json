@@ -1,0 +1,2444 @@
+{
+  "conditions": [
+    [
+      0.171,
+      0.438
+    ],
+    [
+      0.208,
+      0.724
+    ],
+    [
+      0.253,
+      0.912
+    ],
+    [
+      0.319,
+      0.582
+    ],
+    [
+      0.371,
+      0.814
+    ],
+    [
+      0.407,
+      0.475
+    ],
+    [
+      0.459,
+      0.666
+    ],
+    [
+      0.497,
+      0.946
+    ],
+    [
+      0.543,
+      0.541
+    ],
+    [
+      0.582,
+      0.826
+    ],
+    [
+      0.631,
+      0.696
+    ],
+    [
+      0.682,
+      0.974
+    ]
+  ],
+  "rows": [
+    {
+      "friction": [
+        0.171,
+        0.438
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 0.0,
+      "thumb_forward_impulse": 0.0,
+      "thumb_joint_span": [
+        0.003969038994846519,
+        0.007888715114617986
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 7.696159606220402,
+      "end_ct": 3.475852384653069,
+      "peak_ct": 3.8602268494412164,
+      "end_yaw": 14.953626022190425,
+      "active6": 2.397242839300898,
+      "ready_s": 0.0,
+      "ready_rate": 1.6889345350329416e-08,
+      "timeout": false,
+      "release_rate": 1.6889345350329416e-08,
+      "warnings": 0,
+      "max_tilt": 29.814019805214876
+    },
+    {
+      "friction": [
+        0.171,
+        0.438
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.465625,
+      "thumb_load_mean": 0.49014817267946265,
+      "thumb_forward_impulse": 0.09702957983377317,
+      "thumb_joint_span": [
+        1.019496249188546,
+        0.9405199116237057
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.33360592545996315,
+      "end_ct": 4.919903808474998,
+      "peak_ct": 5.023945073057539,
+      "end_yaw": 74.36022884528273,
+      "active6": -0.33360592545996315,
+      "ready_s": 0.0,
+      "ready_rate": 1.6889345350329416e-08,
+      "timeout": false,
+      "release_rate": 1.6889345350329416e-08,
+      "warnings": 0,
+      "max_tilt": 46.76453938382631
+    },
+    {
+      "friction": [
+        0.171,
+        0.438
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4375,
+      "thumb_load_mean": 0.4822702771121685,
+      "thumb_forward_impulse": 0.2725884076915912,
+      "thumb_joint_span": [
+        1.032074249679874,
+        0.928310260278994
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -2.214329714361063,
+      "end_ct": -0.5384250306314222,
+      "peak_ct": 0.7415447839174542,
+      "end_yaw": -79.36600720878586,
+      "active6": -2.214329714361063,
+      "ready_s": 0.0,
+      "ready_rate": 1.6889345350329416e-08,
+      "timeout": false,
+      "release_rate": 1.6889345350329416e-08,
+      "warnings": 0,
+      "max_tilt": 45.586003213081135
+    },
+    {
+      "friction": [
+        0.171,
+        0.438
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 0.0,
+      "thumb_forward_impulse": 0.0,
+      "thumb_joint_span": [
+        0.00427859357748081,
+        0.007828296431336035
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 8.77726860730122,
+      "end_ct": 1.7744536423980755,
+      "peak_ct": 2.291754898273575,
+      "end_yaw": 10.89918838160095,
+      "active6": 2.65196752494898,
+      "ready_s": 0.0,
+      "ready_rate": 7.589396328296669e-09,
+      "timeout": false,
+      "release_rate": 7.589396328296669e-09,
+      "warnings": 0,
+      "max_tilt": 29.46746665862414
+    },
+    {
+      "friction": [
+        0.171,
+        0.438
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.490625,
+      "thumb_load_mean": 0.48713711044420627,
+      "thumb_forward_impulse": 0.07758927592925716,
+      "thumb_joint_span": [
+        1.0192487691835388,
+        0.9410328095107643
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.40550737687697136,
+      "end_ct": 4.92749535916754,
+      "peak_ct": 4.987336014323279,
+      "end_yaw": 75.66980870534572,
+      "active6": -0.40550737687697136,
+      "ready_s": 0.0,
+      "ready_rate": 7.589396328296669e-09,
+      "timeout": false,
+      "release_rate": 7.589396328296669e-09,
+      "warnings": 0,
+      "max_tilt": 46.80369835988564
+    },
+    {
+      "friction": [
+        0.171,
+        0.438
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.459375,
+      "thumb_load_mean": 0.4930594838391974,
+      "thumb_forward_impulse": 0.1916787602715332,
+      "thumb_joint_span": [
+        1.0313969730214139,
+        0.9283316200492371
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -0.7733977613786132,
+      "end_ct": -0.011765926835216975,
+      "peak_ct": 0.781288371958172,
+      "end_yaw": -78.20256127180389,
+      "active6": -0.7733977613786132,
+      "ready_s": 0.0,
+      "ready_rate": 7.589396328296669e-09,
+      "timeout": false,
+      "release_rate": 7.589396328296669e-09,
+      "warnings": 0,
+      "max_tilt": 45.621762613963256
+    },
+    {
+      "friction": [
+        0.208,
+        0.724
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 3.2664358742748545e-05,
+      "thumb_forward_impulse": -0.00030161198685053946,
+      "thumb_joint_span": [
+        0.0037036484279775184,
+        0.0075593099457544055
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 3.112147660488223,
+      "end_ct": 2.0974933306287102,
+      "peak_ct": 2.6749190887694363,
+      "end_yaw": 11.618496882996043,
+      "active6": -0.1250515550696358,
+      "ready_s": 0.0,
+      "ready_rate": 1.860391069289603e-08,
+      "timeout": false,
+      "release_rate": 1.860391069289603e-08,
+      "warnings": 0,
+      "max_tilt": 29.227306820483967
+    },
+    {
+      "friction": [
+        0.208,
+        0.724
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.478125,
+      "thumb_load_mean": 0.5363290113193109,
+      "thumb_forward_impulse": -0.01280879309727795,
+      "thumb_joint_span": [
+        1.018607728583141,
+        0.9431069305877006
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.18597176327006754,
+      "end_ct": 3.339783788998682,
+      "peak_ct": 3.49432155387783,
+      "end_yaw": 77.45537246031198,
+      "active6": -0.18597176327006754,
+      "ready_s": 0.0,
+      "ready_rate": 1.860391069289603e-08,
+      "timeout": false,
+      "release_rate": 1.860391069289603e-08,
+      "warnings": 0,
+      "max_tilt": 46.72223657254623
+    },
+    {
+      "friction": [
+        0.208,
+        0.724
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.48125,
+      "thumb_load_mean": 0.4991288252966207,
+      "thumb_forward_impulse": 0.31953164621894864,
+      "thumb_joint_span": [
+        1.0332512822523021,
+        0.9250300159142524
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -0.26844826144372097,
+      "end_ct": -0.5757292057566878,
+      "peak_ct": 0.6646761528948626,
+      "end_yaw": -83.34926618797431,
+      "active6": -0.26844826144372097,
+      "ready_s": 0.0,
+      "ready_rate": 1.860391069289603e-08,
+      "timeout": false,
+      "release_rate": 1.860391069289603e-08,
+      "warnings": 0,
+      "max_tilt": 45.61215164537077
+    },
+    {
+      "friction": [
+        0.208,
+        0.724
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 0.0,
+      "thumb_forward_impulse": 0.0,
+      "thumb_joint_span": [
+        0.004029724506142834,
+        0.007539879252769957
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 2.700102618009968,
+      "end_ct": 0.1398155163556397,
+      "peak_ct": 0.9829010039481463,
+      "end_yaw": 9.072583691725667,
+      "active6": -0.46715002065032124,
+      "ready_s": 0.0,
+      "ready_rate": 5.18015596373866e-09,
+      "timeout": false,
+      "release_rate": 5.18015596373866e-09,
+      "warnings": 0,
+      "max_tilt": 28.869119557654514
+    },
+    {
+      "friction": [
+        0.208,
+        0.724
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.49375,
+      "thumb_load_mean": 0.5274381304872711,
+      "thumb_forward_impulse": 0.04965147960182718,
+      "thumb_joint_span": [
+        1.0185651030221956,
+        0.9438067106579643
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": 0.1267345874542435,
+      "end_ct": 2.6944796251293854,
+      "peak_ct": 2.857711271592068,
+      "end_yaw": 74.98532909840954,
+      "active6": 0.1267345874542435,
+      "ready_s": 0.0,
+      "ready_rate": 5.18015596373866e-09,
+      "timeout": false,
+      "release_rate": 5.18015596373866e-09,
+      "warnings": 0,
+      "max_tilt": 46.744060436796126
+    },
+    {
+      "friction": [
+        0.208,
+        0.724
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.503125,
+      "thumb_load_mean": 0.496197213186111,
+      "thumb_forward_impulse": 0.12109038344349657,
+      "thumb_joint_span": [
+        1.0322876867960395,
+        0.9251880704010949
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -0.08321474281461372,
+      "end_ct": -0.6512204014674413,
+      "peak_ct": 0.6671503445442194,
+      "end_yaw": -80.74411362917999,
+      "active6": -0.08321474281461372,
+      "ready_s": 0.0,
+      "ready_rate": 5.18015596373866e-09,
+      "timeout": false,
+      "release_rate": 5.18015596373866e-09,
+      "warnings": 0,
+      "max_tilt": 45.57967696357474
+    },
+    {
+      "friction": [
+        0.253,
+        0.912
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00038605003836686966,
+      "thumb_forward_impulse": 0.004216195963635502,
+      "thumb_joint_span": [
+        0.0036177922398186735,
+        0.007504637037442433
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 3.030010359301847,
+      "end_ct": 1.633156464213763,
+      "peak_ct": 2.0460089880090537,
+      "end_yaw": 9.041036679010087,
+      "active6": -0.19639164471077333,
+      "ready_s": 0.0,
+      "ready_rate": 8.755054697102481e-09,
+      "timeout": false,
+      "release_rate": 8.755054697102481e-09,
+      "warnings": 0,
+      "max_tilt": 28.919959620098304
+    },
+    {
+      "friction": [
+        0.253,
+        0.912
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.459375,
+      "thumb_load_mean": 0.5104541175157055,
+      "thumb_forward_impulse": 0.07527527796166396,
+      "thumb_joint_span": [
+        1.0168118795331196,
+        0.9446199040153388
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.09747393481669907,
+      "end_ct": 2.8758052340559352,
+      "peak_ct": 3.0341962045486044,
+      "end_yaw": 77.92639585271874,
+      "active6": -0.09747393481669907,
+      "ready_s": 0.0,
+      "ready_rate": 8.755054697102481e-09,
+      "timeout": false,
+      "release_rate": 8.755054697102481e-09,
+      "warnings": 0,
+      "max_tilt": 46.66469832547883
+    },
+    {
+      "friction": [
+        0.253,
+        0.912
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.471875,
+      "thumb_load_mean": 0.486297708321373,
+      "thumb_forward_impulse": 0.30219631267681557,
+      "thumb_joint_span": [
+        1.034421600158774,
+        0.9232630112837472
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": 0.023847451294791384,
+      "end_ct": -0.7511996335486527,
+      "peak_ct": 0.7511996335486527,
+      "end_yaw": -77.83450350399441,
+      "active6": 0.023847451294791384,
+      "ready_s": 0.0,
+      "ready_rate": 8.755054697102481e-09,
+      "timeout": false,
+      "release_rate": 8.755054697102481e-09,
+      "warnings": 0,
+      "max_tilt": 45.53304483425418
+    },
+    {
+      "friction": [
+        0.253,
+        0.912
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 0.0,
+      "thumb_forward_impulse": 0.0,
+      "thumb_joint_span": [
+        0.003828587437871289,
+        0.007316684658056377
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 2.2925539195865396,
+      "end_ct": 0.10746214768614457,
+      "peak_ct": 0.7986992629546154,
+      "end_yaw": 7.448974012879261,
+      "active6": -0.7009817161543498,
+      "ready_s": 0.0,
+      "ready_rate": 1.9413503407964037e-08,
+      "timeout": false,
+      "release_rate": 1.9413503407964037e-08,
+      "warnings": 0,
+      "max_tilt": 28.58412447125729
+    },
+    {
+      "friction": [
+        0.253,
+        0.912
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.525,
+      "thumb_load_mean": 0.57685520403746,
+      "thumb_forward_impulse": -0.0022008179722915557,
+      "thumb_joint_span": [
+        1.0177417176966126,
+        0.9453102550177863
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": 0.291453068403424,
+      "end_ct": 2.0859345293923064,
+      "peak_ct": 2.273463332724332,
+      "end_yaw": 74.36694349070439,
+      "active6": 0.291453068403424,
+      "ready_s": 0.0,
+      "ready_rate": 1.9413503407964037e-08,
+      "timeout": false,
+      "release_rate": 1.9413503407964037e-08,
+      "warnings": 0,
+      "max_tilt": 46.650674839022386
+    },
+    {
+      "friction": [
+        0.253,
+        0.912
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.5125,
+      "thumb_load_mean": 0.5214355432125334,
+      "thumb_forward_impulse": 0.06612879245928635,
+      "thumb_joint_span": [
+        1.0331182078653536,
+        0.9229078920058108
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -0.10828632746658032,
+      "end_ct": -1.2170879060580828,
+      "peak_ct": 1.2171144795820217,
+      "end_yaw": -75.05458521042311,
+      "active6": -0.10828632746658032,
+      "ready_s": 0.0,
+      "ready_rate": 1.9413503407964037e-08,
+      "timeout": false,
+      "release_rate": 1.9413503407964037e-08,
+      "warnings": 0,
+      "max_tilt": 45.53248461009998
+    },
+    {
+      "friction": [
+        0.319,
+        0.582
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00010796842448743585,
+      "thumb_forward_impulse": 0.0007756289871969123,
+      "thumb_joint_span": [
+        0.0039510351813678846,
+        0.008133439430358089
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 8.712089218470448,
+      "end_ct": 0.9871226207056905,
+      "peak_ct": 1.0442004064385872,
+      "end_yaw": 6.1403450586191,
+      "active6": 3.0837595589461904,
+      "ready_s": 0.0,
+      "ready_rate": 4.47644744843845e-09,
+      "timeout": false,
+      "release_rate": 4.47644744843845e-09,
+      "warnings": 0,
+      "max_tilt": 29.51774279266509
+    },
+    {
+      "friction": [
+        0.319,
+        0.582
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.446875,
+      "thumb_load_mean": 0.5130131853391152,
+      "thumb_forward_impulse": 0.11517600874428852,
+      "thumb_joint_span": [
+        1.0179527902691627,
+        0.9419544990201474
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5568062381602513,
+      "end_ct": 5.364973243253646,
+      "peak_ct": 5.458753404601873,
+      "end_yaw": 75.15169865637988,
+      "active6": -0.5568062381602513,
+      "ready_s": 0.0,
+      "ready_rate": 4.47644744843845e-09,
+      "timeout": false,
+      "release_rate": 4.47644744843845e-09,
+      "warnings": 0,
+      "max_tilt": 46.70304667048453
+    },
+    {
+      "friction": [
+        0.319,
+        0.582
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.415625,
+      "thumb_load_mean": 0.5012786332616698,
+      "thumb_forward_impulse": 0.22321197697399067,
+      "thumb_joint_span": [
+        1.0344592994443675,
+        0.9268936954420808
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.4930508159392732,
+      "end_ct": -1.3006747443188102,
+      "peak_ct": 1.4333222501193639,
+      "end_yaw": -67.5616746485237,
+      "active6": -3.4930508159392732,
+      "ready_s": 0.0,
+      "ready_rate": 4.47644744843845e-09,
+      "timeout": false,
+      "release_rate": 4.47644744843845e-09,
+      "warnings": 0,
+      "max_tilt": 45.590073780431624
+    },
+    {
+      "friction": [
+        0.319,
+        0.582
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00019142926366495083,
+      "thumb_forward_impulse": 0.001349382976520914,
+      "thumb_joint_span": [
+        0.0041969638353577254,
+        0.008059337049435136
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 8.875183779398107,
+      "end_ct": 0.4550053884707225,
+      "peak_ct": 0.5857720602584051,
+      "end_yaw": 5.015377166589738,
+      "active6": 2.9183543671106067,
+      "ready_s": 0.0,
+      "ready_rate": 9.373337766286921e-09,
+      "timeout": false,
+      "release_rate": 9.373337766286921e-09,
+      "warnings": 0,
+      "max_tilt": 29.13196951889956
+    },
+    {
+      "friction": [
+        0.319,
+        0.582
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4875,
+      "thumb_load_mean": 0.5347042687151508,
+      "thumb_forward_impulse": 0.07374946405324805,
+      "thumb_joint_span": [
+        1.0175909551127555,
+        0.9424410232672609
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5777045306006673,
+      "end_ct": 5.221345945902814,
+      "peak_ct": 5.321344745417675,
+      "end_yaw": 75.43969720247448,
+      "active6": -0.5777045306006673,
+      "ready_s": 0.0,
+      "ready_rate": 9.373337766286921e-09,
+      "timeout": false,
+      "release_rate": 9.373337766286921e-09,
+      "warnings": 0,
+      "max_tilt": 46.7464984004916
+    },
+    {
+      "friction": [
+        0.319,
+        0.582
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.5125,
+      "thumb_load_mean": 0.5642244499741216,
+      "thumb_forward_impulse": 0.2926219475817299,
+      "thumb_joint_span": [
+        1.0339281124862187,
+        0.9271181573979278
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.028746294032023,
+      "end_ct": -1.1180785118319403,
+      "peak_ct": 1.2516431686124199,
+      "end_yaw": -66.88725244929576,
+      "active6": -3.028746294032023,
+      "ready_s": 0.0,
+      "ready_rate": 9.373337766286921e-09,
+      "timeout": false,
+      "release_rate": 9.373337766286921e-09,
+      "warnings": 0,
+      "max_tilt": 45.62783860559129
+    },
+    {
+      "friction": [
+        0.371,
+        0.814
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.000220221516414108,
+      "thumb_forward_impulse": 0.002253303943898116,
+      "thumb_joint_span": [
+        0.004063068081913368,
+        0.00784497413016938
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 4.610662322116452,
+      "end_ct": -0.17773907939350914,
+      "peak_ct": 0.7329547051026879,
+      "end_yaw": 2.721785700557037,
+      "active6": 0.7203881248797389,
+      "ready_s": 0.0,
+      "ready_rate": 3.4155663938779606e-08,
+      "timeout": false,
+      "release_rate": 3.4155663938779606e-08,
+      "warnings": 0,
+      "max_tilt": 28.79934364663055
+    },
+    {
+      "friction": [
+        0.371,
+        0.814
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4375,
+      "thumb_load_mean": 0.5132443538510579,
+      "thumb_forward_impulse": 0.02890481590405215,
+      "thumb_joint_span": [
+        1.0157093605262497,
+        0.9437920726501952
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.6143009213990545,
+      "end_ct": 4.968506497971795,
+      "peak_ct": 5.065165421999921,
+      "end_yaw": 77.00784078255994,
+      "active6": -0.6143009213990545,
+      "ready_s": 0.0,
+      "ready_rate": 3.4155663938779606e-08,
+      "timeout": false,
+      "release_rate": 3.4155663938779606e-08,
+      "warnings": 0,
+      "max_tilt": 46.663838954534796
+    },
+    {
+      "friction": [
+        0.371,
+        0.814
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4375,
+      "thumb_load_mean": 0.5320301125090339,
+      "thumb_forward_impulse": -0.03992499584148841,
+      "thumb_joint_span": [
+        1.0364728971849444,
+        0.9244923186991101
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.0093469732911062,
+      "end_ct": -1.244067926326691,
+      "peak_ct": 1.3318560539751325,
+      "end_yaw": -66.12888740619049,
+      "active6": -3.0093469732911062,
+      "ready_s": 0.0,
+      "ready_rate": 3.4155663938779606e-08,
+      "timeout": false,
+      "release_rate": 3.4155663938779606e-08,
+      "warnings": 0,
+      "max_tilt": 45.705320692002
+    },
+    {
+      "friction": [
+        0.371,
+        0.814
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00019628395136249955,
+      "thumb_forward_impulse": 0.001989414766228135,
+      "thumb_joint_span": [
+        0.004162843939533312,
+        0.007625471402164699
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 3.837997383361623,
+      "end_ct": -1.4938087387247212,
+      "peak_ct": 2.024481943524459,
+      "end_yaw": 1.0634951539221453,
+      "active6": 0.15855084651725054,
+      "ready_s": 0.0,
+      "ready_rate": 2.7480056913763662e-08,
+      "timeout": false,
+      "release_rate": 2.7480056913763662e-08,
+      "warnings": 0,
+      "max_tilt": 28.518178721861307
+    },
+    {
+      "friction": [
+        0.371,
+        0.814
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.50625,
+      "thumb_load_mean": 0.5725992707374632,
+      "thumb_forward_impulse": -0.06753764430251016,
+      "thumb_joint_span": [
+        1.0149160834867506,
+        0.9444811110362363
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.52454976693637,
+      "end_ct": 4.573828301982618,
+      "peak_ct": 4.672039477602771,
+      "end_yaw": 76.146551607114,
+      "active6": -0.52454976693637,
+      "ready_s": 0.0,
+      "ready_rate": 2.7480056913763662e-08,
+      "timeout": false,
+      "release_rate": 2.7480056913763662e-08,
+      "warnings": 0,
+      "max_tilt": 46.717744703613185
+    },
+    {
+      "friction": [
+        0.371,
+        0.814
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.45625,
+      "thumb_load_mean": 0.5336438872307276,
+      "thumb_forward_impulse": 0.33447777670755274,
+      "thumb_joint_span": [
+        1.0353222908803414,
+        0.9246854471418255
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -2.414623947511602,
+      "end_ct": -1.0806169242516785,
+      "peak_ct": 1.1522497170990202,
+      "end_yaw": -65.22669474506363,
+      "active6": -2.414623947511602,
+      "ready_s": 0.0,
+      "ready_rate": 2.7480056913763662e-08,
+      "timeout": false,
+      "release_rate": 2.7480056913763662e-08,
+      "warnings": 0,
+      "max_tilt": 45.684248572357944
+    },
+    {
+      "friction": [
+        0.407,
+        0.475
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 8.615682087308909e-05,
+      "thumb_forward_impulse": 0.00020018387545220055,
+      "thumb_joint_span": [
+        0.004174252619856961,
+        0.008864167153775429
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 18.62956348218499,
+      "end_ct": 2.211102779549149,
+      "peak_ct": 2.2153812878701715,
+      "end_yaw": 6.616004675124254,
+      "active6": 8.613550612776242,
+      "ready_s": 0.0,
+      "ready_rate": 1.2032009212915424e-08,
+      "timeout": false,
+      "release_rate": 1.2032009212915424e-08,
+      "warnings": 0,
+      "max_tilt": 30.053209200445764
+    },
+    {
+      "friction": [
+        0.407,
+        0.475
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.446875,
+      "thumb_load_mean": 0.500832158791186,
+      "thumb_forward_impulse": 0.16873275981881794,
+      "thumb_joint_span": [
+        1.0186350619367712,
+        0.9408805105927612
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.33474457143142433,
+      "end_ct": 5.560237427134259,
+      "peak_ct": 5.667431965695415,
+      "end_yaw": 69.4714225580812,
+      "active6": -0.33474457143142433,
+      "ready_s": 0.0,
+      "ready_rate": 1.2032009212915424e-08,
+      "timeout": false,
+      "release_rate": 1.2032009212915424e-08,
+      "warnings": 0,
+      "max_tilt": 46.68460747608892
+    },
+    {
+      "friction": [
+        0.407,
+        0.475
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.44375,
+      "thumb_load_mean": 0.5117453857716563,
+      "thumb_forward_impulse": 0.1271286247847882,
+      "thumb_joint_span": [
+        1.0340183189515475,
+        0.9279717077551207
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.810188637870432,
+      "end_ct": -1.6310311577292242,
+      "peak_ct": 1.7131731190317363,
+      "end_yaw": -61.65900886186231,
+      "active6": -3.810188637870432,
+      "ready_s": 0.0,
+      "ready_rate": 1.2032009212915424e-08,
+      "timeout": false,
+      "release_rate": 1.2032009212915424e-08,
+      "warnings": 0,
+      "max_tilt": 45.642679293286974
+    },
+    {
+      "friction": [
+        0.407,
+        0.475
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 0.0,
+      "thumb_forward_impulse": 0.0,
+      "thumb_joint_span": [
+        0.004512120227709887,
+        0.00868475913567722
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 20.6989951516379,
+      "end_ct": 2.439216404135442,
+      "peak_ct": 2.4456968486589163,
+      "end_yaw": 6.530562197211398,
+      "active6": 9.35001432577573,
+      "ready_s": 0.0,
+      "ready_rate": 8.850643132103713e-09,
+      "timeout": false,
+      "release_rate": 8.850643132103713e-09,
+      "warnings": 0,
+      "max_tilt": 29.59209029817731
+    },
+    {
+      "friction": [
+        0.407,
+        0.475
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4875,
+      "thumb_load_mean": 0.5275716523235705,
+      "thumb_forward_impulse": 0.1122508172220584,
+      "thumb_joint_span": [
+        1.0186455736765887,
+        0.941385171239394
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.38951908270089725,
+      "end_ct": 5.526828488234854,
+      "peak_ct": 5.626691431508057,
+      "end_yaw": 70.46704825353547,
+      "active6": -0.38951908270089725,
+      "ready_s": 0.0,
+      "ready_rate": 8.850643132103713e-09,
+      "timeout": false,
+      "release_rate": 8.850643132103713e-09,
+      "warnings": 0,
+      "max_tilt": 46.73289571606734
+    },
+    {
+      "friction": [
+        0.407,
+        0.475
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.5375,
+      "thumb_load_mean": 0.5931761027583565,
+      "thumb_forward_impulse": 0.04416445546018654,
+      "thumb_joint_span": [
+        1.033509305904802,
+        0.9280022842549044
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.7332827964126785,
+      "end_ct": -1.5459500903905035,
+      "peak_ct": 1.6349002786897315,
+      "end_yaw": -61.56593753709138,
+      "active6": -3.7332827964126785,
+      "ready_s": 0.0,
+      "ready_rate": 8.850643132103713e-09,
+      "timeout": false,
+      "release_rate": 8.850643132103713e-09,
+      "warnings": 0,
+      "max_tilt": 45.619393850029724
+    },
+    {
+      "friction": [
+        0.459,
+        0.666
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00015431604134636447,
+      "thumb_forward_impulse": 0.0006644214051032165,
+      "thumb_joint_span": [
+        0.004107268552339366,
+        0.008424017459154776
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 13.681526920946244,
+      "end_ct": 0.4060817336986165,
+      "peak_ct": 0.49843882622751556,
+      "end_yaw": 2.1932190163181193,
+      "active6": 5.764271968203976,
+      "ready_s": 0.0,
+      "ready_rate": 1.0721498310625853e-08,
+      "timeout": false,
+      "release_rate": 1.0721498310625853e-08,
+      "warnings": 0,
+      "max_tilt": 29.35530563464854
+    },
+    {
+      "friction": [
+        0.459,
+        0.666
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.415625,
+      "thumb_load_mean": 0.4778924261391094,
+      "thumb_forward_impulse": 0.23946099171592905,
+      "thumb_joint_span": [
+        1.0165670798260473,
+        0.9426184586192993
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5188495649753246,
+      "end_ct": 5.565250090079258,
+      "peak_ct": 5.658892578853751,
+      "end_yaw": 73.09489902620491,
+      "active6": -0.5188495649753246,
+      "ready_s": 0.0,
+      "ready_rate": 1.0721498310625853e-08,
+      "timeout": false,
+      "release_rate": 1.0721498310625853e-08,
+      "warnings": 0,
+      "max_tilt": 46.62330077860136
+    },
+    {
+      "friction": [
+        0.459,
+        0.666
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.378125,
+      "thumb_load_mean": 0.467520129917402,
+      "thumb_forward_impulse": 0.17910991614369423,
+      "thumb_joint_span": [
+        1.0359713924083707,
+        0.9262247666292891
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.6049829127755686,
+      "end_ct": -1.568260457692018,
+      "peak_ct": 1.6539619573383897,
+      "end_yaw": -61.21286202272234,
+      "active6": -3.6049829127755686,
+      "ready_s": 0.0,
+      "ready_rate": 1.0721498310625853e-08,
+      "timeout": false,
+      "release_rate": 1.0721498310625853e-08,
+      "warnings": 0,
+      "max_tilt": 45.646825915003426
+    },
+    {
+      "friction": [
+        0.459,
+        0.666
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.003125,
+      "thumb_load_mean": 0.0004749900869268792,
+      "thumb_forward_impulse": 0.0004703446619440999,
+      "thumb_joint_span": [
+        0.004440598124909878,
+        0.00825215670891978
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 12.375744079652396,
+      "end_ct": -0.12892508097634603,
+      "peak_ct": 0.8642097061843518,
+      "end_yaw": 1.43131228181643,
+      "active6": 5.067837151521782,
+      "ready_s": 0.0,
+      "ready_rate": 2.0813952689297027e-08,
+      "timeout": false,
+      "release_rate": 2.0813952689297027e-08,
+      "warnings": 0,
+      "max_tilt": 28.92637882870125
+    },
+    {
+      "friction": [
+        0.459,
+        0.666
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.478125,
+      "thumb_load_mean": 0.5362907879408476,
+      "thumb_forward_impulse": 0.08249770803102319,
+      "thumb_joint_span": [
+        1.0166511512997354,
+        0.9431285695841511
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.536956360003516,
+      "end_ct": 5.473232610931863,
+      "peak_ct": 5.563021617930827,
+      "end_yaw": 73.34089689985863,
+      "active6": -0.536956360003516,
+      "ready_s": 0.0,
+      "ready_rate": 2.0813952689297027e-08,
+      "timeout": false,
+      "release_rate": 2.0813952689297027e-08,
+      "warnings": 0,
+      "max_tilt": 46.71194672068335
+    },
+    {
+      "friction": [
+        0.459,
+        0.666
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.459375,
+      "thumb_load_mean": 0.5624891800277212,
+      "thumb_forward_impulse": 0.1444468351306392,
+      "thumb_joint_span": [
+        1.035309001354274,
+        0.9263039234004133
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.386968483726115,
+      "end_ct": -1.4742334776327874,
+      "peak_ct": 1.5734114764337837,
+      "end_yaw": -59.910928563142235,
+      "active6": -3.386968483726115,
+      "ready_s": 0.0,
+      "ready_rate": 2.0813952689297027e-08,
+      "timeout": false,
+      "release_rate": 2.0813952689297027e-08,
+      "warnings": 0,
+      "max_tilt": 45.63478773855596
+    },
+    {
+      "friction": [
+        0.497,
+        0.946
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00019327008820267086,
+      "thumb_forward_impulse": 0.001699643453382128,
+      "thumb_joint_span": [
+        0.0050775938814020816,
+        0.008569028186694333
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 5.845179798776861,
+      "end_ct": -1.3562302250747025,
+      "peak_ct": 1.8868740063777416,
+      "end_yaw": -2.465594159534294,
+      "active6": 1.5523005580314087,
+      "ready_s": 0.0,
+      "ready_rate": 8.295899709605172e-08,
+      "timeout": false,
+      "release_rate": 8.295899709605172e-08,
+      "warnings": 0,
+      "max_tilt": 28.411855481627647
+    },
+    {
+      "friction": [
+        0.497,
+        0.946
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.440625,
+      "thumb_load_mean": 0.5069309850178388,
+      "thumb_forward_impulse": 0.2438464720406952,
+      "thumb_joint_span": [
+        1.0137549924157105,
+        0.9448903623906721
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.6330345208256865,
+      "end_ct": 5.3168966799140085,
+      "peak_ct": 5.406694091268998,
+      "end_yaw": 75.66614811154702,
+      "active6": -0.6330345208256865,
+      "ready_s": 0.0,
+      "ready_rate": 8.295899709605172e-08,
+      "timeout": false,
+      "release_rate": 8.295899709605172e-08,
+      "warnings": 0,
+      "max_tilt": 46.58971913417883
+    },
+    {
+      "friction": [
+        0.497,
+        0.946
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.39375,
+      "thumb_load_mean": 0.49352259705341445,
+      "thumb_forward_impulse": 0.21989003617744587,
+      "thumb_joint_span": [
+        1.0382483648547192,
+        0.9235655709811421
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.1671962690021926,
+      "end_ct": -1.4242091432610615,
+      "peak_ct": 1.5142658375374158,
+      "end_yaw": -60.14701143424043,
+      "active6": -3.1671962690021926,
+      "ready_s": 0.0,
+      "ready_rate": 8.295899709605172e-08,
+      "timeout": false,
+      "release_rate": 8.295899709605172e-08,
+      "warnings": 0,
+      "max_tilt": 45.68236853115312
+    },
+    {
+      "friction": [
+        0.497,
+        0.946
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00027131172393451833,
+      "thumb_forward_impulse": 0.0031819679007495183,
+      "thumb_joint_span": [
+        0.004250285624185973,
+        0.008103834525094583
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 5.548623936916725,
+      "end_ct": -2.8063569733540175,
+      "peak_ct": 3.25839735241369,
+      "end_yaw": -6.295662677242219,
+      "active6": 1.2914156503346776,
+      "ready_s": 0.0,
+      "ready_rate": 5.580588693733151e-08,
+      "timeout": false,
+      "release_rate": 5.580588693733151e-08,
+      "warnings": 0,
+      "max_tilt": 27.739307403489505
+    },
+    {
+      "friction": [
+        0.497,
+        0.946
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.484375,
+      "thumb_load_mean": 0.5402647417035299,
+      "thumb_forward_impulse": 0.15564153156303992,
+      "thumb_joint_span": [
+        1.013493089840348,
+        0.9455710874717809
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5632429084813141,
+      "end_ct": 5.033323889187521,
+      "peak_ct": 5.123737638619421,
+      "end_yaw": 75.31284510792231,
+      "active6": -0.5632429084813141,
+      "ready_s": 0.0,
+      "ready_rate": 5.580588693733151e-08,
+      "timeout": false,
+      "release_rate": 5.580588693733151e-08,
+      "warnings": 0,
+      "max_tilt": 46.66846719764147
+    },
+    {
+      "friction": [
+        0.497,
+        0.946
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4375,
+      "thumb_load_mean": 0.5298137177819956,
+      "thumb_forward_impulse": 0.2989066022905428,
+      "thumb_joint_span": [
+        1.037372619480582,
+        0.9233614636069882
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -2.917386926761835,
+      "end_ct": -1.3200724483540875,
+      "peak_ct": 1.4179454644400524,
+      "end_yaw": -59.636379309743766,
+      "active6": -2.917386926761835,
+      "ready_s": 0.0,
+      "ready_rate": 5.580588693733151e-08,
+      "timeout": false,
+      "release_rate": 5.580588693733151e-08,
+      "warnings": 0,
+      "max_tilt": 45.708343435823046
+    },
+    {
+      "friction": [
+        0.543,
+        0.541
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 7.585613004713276e-05,
+      "thumb_forward_impulse": 0.00036347659325500643,
+      "thumb_joint_span": [
+        0.0050682592748913236,
+        0.008983616676526557
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 0.34496842425481655,
+      "end_ct": 0.2750091946060114,
+      "peak_ct": 0.32925064877272675,
+      "end_yaw": 4.911572559511009,
+      "active6": 0.2304138989907939,
+      "ready_s": 0.0,
+      "ready_rate": 8.745479712430897e-09,
+      "timeout": false,
+      "release_rate": 8.745479712430897e-09,
+      "warnings": 0,
+      "max_tilt": 29.925653231640144
+    },
+    {
+      "friction": [
+        0.543,
+        0.541
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.425,
+      "thumb_load_mean": 0.4742305832714882,
+      "thumb_forward_impulse": 0.27325289143731196,
+      "thumb_joint_span": [
+        1.0177047031894455,
+        0.9415153833000921
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.2702884315423506,
+      "end_ct": 5.618278282149558,
+      "peak_ct": 5.731784362291281,
+      "end_yaw": 67.50966464296168,
+      "active6": -0.2702884315423506,
+      "ready_s": 0.0,
+      "ready_rate": 8.745479712430897e-09,
+      "timeout": false,
+      "release_rate": 8.745479712430897e-09,
+      "warnings": 0,
+      "max_tilt": 46.61330073923403
+    },
+    {
+      "friction": [
+        0.543,
+        0.541
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.409375,
+      "thumb_load_mean": 0.4980791729041723,
+      "thumb_forward_impulse": 0.10451172072291122,
+      "thumb_joint_span": [
+        1.0348416620299004,
+        0.9272989116273715
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.661633002467155,
+      "end_ct": -1.7269660014123782,
+      "peak_ct": 1.831932803403711,
+      "end_yaw": -57.32015525530432,
+      "active6": -3.661633002467155,
+      "ready_s": 0.0,
+      "ready_rate": 8.745479712430897e-09,
+      "timeout": false,
+      "release_rate": 8.745479712430897e-09,
+      "warnings": 0,
+      "max_tilt": 45.66386671179643
+    },
+    {
+      "friction": [
+        0.543,
+        0.541
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 7.288207466695294e-05,
+      "thumb_forward_impulse": 0.00035924520844075143,
+      "thumb_joint_span": [
+        0.004840534486783871,
+        0.00882054227830445
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 10.90662162247832,
+      "end_ct": 0.8276576718501747,
+      "peak_ct": 0.8332610657319488,
+      "end_yaw": 3.242480935440232,
+      "active6": 5.265434248083579,
+      "ready_s": 0.0,
+      "ready_rate": 9.89843314527129e-09,
+      "timeout": false,
+      "release_rate": 9.89843314527129e-09,
+      "warnings": 0,
+      "max_tilt": 29.456033552374322
+    },
+    {
+      "friction": [
+        0.543,
+        0.541
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.459375,
+      "thumb_load_mean": 0.5162945443136989,
+      "thumb_forward_impulse": 0.2123924799478577,
+      "thumb_joint_span": [
+        1.0178881851099413,
+        0.9420491473498677
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.3499290794187301,
+      "end_ct": 5.609042386084316,
+      "peak_ct": 5.706661911923519,
+      "end_yaw": 69.23388843403272,
+      "active6": -0.3499290794187301,
+      "ready_s": 0.0,
+      "ready_rate": 9.89843314527129e-09,
+      "timeout": false,
+      "release_rate": 9.89843314527129e-09,
+      "warnings": 0,
+      "max_tilt": 46.70560728138994
+    },
+    {
+      "friction": [
+        0.543,
+        0.541
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.428125,
+      "thumb_load_mean": 0.49315984495673015,
+      "thumb_forward_impulse": 0.017527974613117885,
+      "thumb_joint_span": [
+        1.0346207179439457,
+        0.9274573970810517
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.636224132840074,
+      "end_ct": -1.6798476387670298,
+      "peak_ct": 1.7923012097190807,
+      "end_yaw": -57.17537775249999,
+      "active6": -3.636224132840074,
+      "ready_s": 0.0,
+      "ready_rate": 9.89843314527129e-09,
+      "timeout": false,
+      "release_rate": 9.89843314527129e-09,
+      "warnings": 0,
+      "max_tilt": 45.64968870123333
+    },
+    {
+      "friction": [
+        0.582,
+        0.826
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00037693738499638664,
+      "thumb_forward_impulse": 0.002296829491444571,
+      "thumb_joint_span": [
+        0.004896389318741506,
+        0.008357906315407657
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 11.313081317885416,
+      "end_ct": -1.2012438353409076,
+      "peak_ct": 1.709278874320674,
+      "end_yaw": -4.7253874906330635,
+      "active6": 4.6382385458458195,
+      "ready_s": 0.0,
+      "ready_rate": 5.960295901539322e-08,
+      "timeout": false,
+      "release_rate": 5.960295901539322e-08,
+      "warnings": 0,
+      "max_tilt": 28.938946198427033
+    },
+    {
+      "friction": [
+        0.582,
+        0.826
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4625,
+      "thumb_load_mean": 0.5534554610684239,
+      "thumb_forward_impulse": 0.22508023913622885,
+      "thumb_joint_span": [
+        1.0148764058203945,
+        0.9437311029311704
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5037809714641649,
+      "end_ct": 5.593107001073519,
+      "peak_ct": 5.684570494479893,
+      "end_yaw": 72.59313853272462,
+      "active6": -0.5037809714641649,
+      "ready_s": 0.0,
+      "ready_rate": 5.960295901539322e-08,
+      "timeout": false,
+      "release_rate": 5.960295901539322e-08,
+      "warnings": 0,
+      "max_tilt": 46.552987489276354
+    },
+    {
+      "friction": [
+        0.582,
+        0.826
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.39375,
+      "thumb_load_mean": 0.5024693035388417,
+      "thumb_forward_impulse": 0.3746891634171127,
+      "thumb_joint_span": [
+        1.0379068118855974,
+        0.9244853441731647
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.400142192982207,
+      "end_ct": -1.6038444505906937,
+      "peak_ct": 1.7098944601259147,
+      "end_yaw": -57.12278849506007,
+      "active6": -3.400142192982207,
+      "ready_s": 0.0,
+      "ready_rate": 5.960295901539322e-08,
+      "timeout": false,
+      "release_rate": 5.960295901539322e-08,
+      "warnings": 0,
+      "max_tilt": 45.683808676980064
+    },
+    {
+      "friction": [
+        0.582,
+        0.826
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 7.516069014472313e-05,
+      "thumb_forward_impulse": 0.0007479393183907285,
+      "thumb_joint_span": [
+        0.00432376978986998,
+        0.008174416819221403
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 10.311311076802559,
+      "end_ct": -1.8633131874724886,
+      "peak_ct": 2.387947894418047,
+      "end_yaw": -5.497562259940784,
+      "active6": 4.176402267018004,
+      "ready_s": 0.0,
+      "ready_rate": 4.432442491279823e-08,
+      "timeout": false,
+      "release_rate": 4.432442491279823e-08,
+      "warnings": 0,
+      "max_tilt": 28.232248055245154
+    },
+    {
+      "friction": [
+        0.582,
+        0.826
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.4625,
+      "thumb_load_mean": 0.5295600955518217,
+      "thumb_forward_impulse": -0.0071632412611688555,
+      "thumb_joint_span": [
+        1.0148525520277165,
+        0.9445728765690379
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5565429991804912,
+      "end_ct": 5.552533323441665,
+      "peak_ct": 5.637756186036774,
+      "end_yaw": 73.2961625489188,
+      "active6": -0.5565429991804912,
+      "ready_s": 0.0,
+      "ready_rate": 4.432442491279823e-08,
+      "timeout": false,
+      "release_rate": 4.432442491279823e-08,
+      "warnings": 0,
+      "max_tilt": 46.65628415038696
+    },
+    {
+      "friction": [
+        0.582,
+        0.826
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.43125,
+      "thumb_load_mean": 0.5285033535199645,
+      "thumb_forward_impulse": 0.12183759381948779,
+      "thumb_joint_span": [
+        1.0371599519199302,
+        0.924518251919959
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.257759765112553,
+      "end_ct": -1.5285887547659323,
+      "peak_ct": 1.6505139359000893,
+      "end_yaw": -55.81736186605531,
+      "active6": -3.257759765112553,
+      "ready_s": 0.0,
+      "ready_rate": 4.432442491279823e-08,
+      "timeout": false,
+      "release_rate": 4.432442491279823e-08,
+      "warnings": 0,
+      "max_tilt": 45.68622298668298
+    },
+    {
+      "friction": [
+        0.631,
+        0.696
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.03125,
+      "thumb_load_mean": 0.004897777354853549,
+      "thumb_forward_impulse": 0.004224425610526042,
+      "thumb_joint_span": [
+        0.00594339297458088,
+        0.00884397575946122
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 4.081006696137371,
+      "end_ct": 0.1746853201125936,
+      "peak_ct": 0.5638118004826259,
+      "end_yaw": 1.9477888526884535,
+      "active6": 1.8575505916982193,
+      "ready_s": 0.0,
+      "ready_rate": 2.115450592117958e-08,
+      "timeout": false,
+      "release_rate": 2.115450592117958e-08,
+      "warnings": 0,
+      "max_tilt": 30.39057300257885
+    },
+    {
+      "friction": [
+        0.631,
+        0.696
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.44375,
+      "thumb_load_mean": 0.5215355547708846,
+      "thumb_forward_impulse": 0.2244775180462616,
+      "thumb_joint_span": [
+        1.016002671846262,
+        0.9428791091824813
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.33765985853299707,
+      "end_ct": 5.6918029813284114,
+      "peak_ct": 5.7964510807966825,
+      "end_yaw": 69.07044495892767,
+      "active6": -0.33765985853299707,
+      "ready_s": 0.0,
+      "ready_rate": 2.115450592117958e-08,
+      "timeout": false,
+      "release_rate": 2.115450592117958e-08,
+      "warnings": 0,
+      "max_tilt": 46.56922430122537
+    },
+    {
+      "friction": [
+        0.631,
+        0.696
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.40625,
+      "thumb_load_mean": 0.5068155036230466,
+      "thumb_forward_impulse": 0.11390096269649626,
+      "thumb_joint_span": [
+        1.036904980649116,
+        0.9259290966928433
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.4987685215732234,
+      "end_ct": -1.6987415982068603,
+      "peak_ct": 1.8139214602358733,
+      "end_yaw": -55.49315334440748,
+      "active6": -3.4987685215732234,
+      "ready_s": 0.0,
+      "ready_rate": 2.115450592117958e-08,
+      "timeout": false,
+      "release_rate": 2.115450592117958e-08,
+      "warnings": 0,
+      "max_tilt": 45.68158197557747
+    },
+    {
+      "friction": [
+        0.631,
+        0.696
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0,
+      "thumb_load_mean": 6.25200692369909e-05,
+      "thumb_forward_impulse": 0.0005477894980221434,
+      "thumb_joint_span": [
+        0.004353585598455584,
+        0.00872829637891294
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 18.178595895368804,
+      "end_ct": 0.5886940401782291,
+      "peak_ct": 0.5895395791882717,
+      "end_yaw": 1.0943497927058696,
+      "active6": 8.259346956848043,
+      "ready_s": 0.0,
+      "ready_rate": 2.5522587563058154e-08,
+      "timeout": false,
+      "release_rate": 2.5522587563058154e-08,
+      "warnings": 0,
+      "max_tilt": 29.028748683787896
+    },
+    {
+      "friction": [
+        0.631,
+        0.696
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.45625,
+      "thumb_load_mean": 0.5083775548483429,
+      "thumb_forward_impulse": 0.21859347207101162,
+      "thumb_joint_span": [
+        1.0161973207807764,
+        0.9434190917999539
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.41079645419299815,
+      "end_ct": 5.629147867974372,
+      "peak_ct": 5.718210210669997,
+      "end_yaw": 70.40762305264519,
+      "active6": -0.41079645419299815,
+      "ready_s": 0.0,
+      "ready_rate": 2.5522587563058154e-08,
+      "timeout": false,
+      "release_rate": 2.5522587563058154e-08,
+      "warnings": 0,
+      "max_tilt": 46.67474161480088
+    },
+    {
+      "friction": [
+        0.631,
+        0.696
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.5125,
+      "thumb_load_mean": 0.6150444898533581,
+      "thumb_forward_impulse": 0.2321318264638184,
+      "thumb_joint_span": [
+        1.0362351803418335,
+        0.9255780577229591
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.460194914997809,
+      "end_ct": -1.6522417238308365,
+      "peak_ct": 1.7793924531939675,
+      "end_yaw": -54.95595768951215,
+      "active6": -3.460194914997809,
+      "ready_s": 0.0,
+      "ready_rate": 2.5522587563058154e-08,
+      "timeout": false,
+      "release_rate": 2.5522587563058154e-08,
+      "warnings": 0,
+      "max_tilt": 45.66656762783997
+    },
+    {
+      "friction": [
+        0.682,
+        0.974
+      ],
+      "mass": 0.05,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.009375,
+      "thumb_load_mean": 0.0008854710112855141,
+      "thumb_forward_impulse": 0.002149533291985951,
+      "thumb_joint_span": [
+        0.008534378400111842,
+        0.012804745915823201
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 7.2846885240183665,
+      "end_ct": -0.9123101909347238,
+      "peak_ct": 1.380847008196025,
+      "end_yaw": -3.792979306604646,
+      "active6": 4.056312215879416,
+      "ready_s": 0.0,
+      "ready_rate": 9.995055242932553e-08,
+      "timeout": false,
+      "release_rate": 9.995055242932553e-08,
+      "warnings": 0,
+      "max_tilt": 57.87491505844607
+    },
+    {
+      "friction": [
+        0.682,
+        0.974
+      ],
+      "mass": 0.05,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.459375,
+      "thumb_load_mean": 0.5371647382206801,
+      "thumb_forward_impulse": 0.3577915889261392,
+      "thumb_joint_span": [
+        1.0132698572373058,
+        0.9450477463766894
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.4758547616358132,
+      "end_ct": 5.5910765600652494,
+      "peak_ct": 5.681071038663818,
+      "end_yaw": 72.05304786155648,
+      "active6": -0.4758547616358132,
+      "ready_s": 0.0,
+      "ready_rate": 9.995055242932553e-08,
+      "timeout": false,
+      "release_rate": 9.995055242932553e-08,
+      "warnings": 0,
+      "max_tilt": 46.51307865002775
+    },
+    {
+      "friction": [
+        0.682,
+        0.974
+      ],
+      "mass": 0.05,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.38125,
+      "thumb_load_mean": 0.49441156811929954,
+      "thumb_forward_impulse": 0.21606123571231728,
+      "thumb_joint_span": [
+        1.0395036387537104,
+        0.9231868283142959
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.24483266031709,
+      "end_ct": -1.6036467916035992,
+      "peak_ct": 1.7204510180559847,
+      "end_yaw": -54.675500408806094,
+      "active6": -3.24483266031709,
+      "ready_s": 0.0,
+      "ready_rate": 9.995055242932553e-08,
+      "timeout": false,
+      "release_rate": 9.995055242932553e-08,
+      "warnings": 0,
+      "max_tilt": 45.70272241999186
+    },
+    {
+      "friction": [
+        0.682,
+        0.974
+      ],
+      "mass": 0.0,
+      "motion": "forward",
+      "seconds": 12.8,
+      "thumb_contact_time": 0.0015625,
+      "thumb_load_mean": 0.00012268593946288296,
+      "thumb_forward_impulse": 0.0014984851622171739,
+      "thumb_joint_span": [
+        0.005023485406452088,
+        0.00855240468405273
+      ],
+      "thumb_command_span": [
+        0.0,
+        0.0
+      ],
+      "states": [],
+      "dx": 8.751358339097758,
+      "end_ct": -1.7358835690042527,
+      "peak_ct": 2.2074837300581716,
+      "end_yaw": -5.805220422293978,
+      "active6": 3.3756324623798,
+      "ready_s": 0.0,
+      "ready_rate": 6.730877067794068e-08,
+      "timeout": false,
+      "release_rate": 6.730877067794068e-08,
+      "warnings": 0,
+      "max_tilt": 28.640959014419668
+    },
+    {
+      "friction": [
+        0.682,
+        0.974
+      ],
+      "mass": 0.0,
+      "motion": "turn_left",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.484375,
+      "thumb_load_mean": 0.561330363213524,
+      "thumb_forward_impulse": 0.055167102434690966,
+      "thumb_joint_span": [
+        1.0135072836173726,
+        0.94581457238245
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9395106705998094
+      ],
+      "states": [],
+      "dx": -0.5243646418332091,
+      "end_ct": 5.522600963386017,
+      "peak_ct": 5.604742802834724,
+      "end_yaw": 72.72277116539308,
+      "active6": -0.5243646418332091,
+      "ready_s": 0.0,
+      "ready_rate": 6.730877067794068e-08,
+      "timeout": false,
+      "release_rate": 6.730877067794068e-08,
+      "warnings": 0,
+      "max_tilt": 46.61219535352229
+    },
+    {
+      "friction": [
+        0.682,
+        0.974
+      ],
+      "mass": 0.0,
+      "motion": "turn_right",
+      "seconds": 6.4,
+      "thumb_contact_time": 0.453125,
+      "thumb_load_mean": 0.5740907445454455,
+      "thumb_forward_impulse": 0.039266053842366026,
+      "thumb_joint_span": [
+        1.0384821724315383,
+        0.9234396195160992
+      ],
+      "thumb_command_span": [
+        1.0347841839353982,
+        0.9326754721725515
+      ],
+      "states": [],
+      "dx": -3.1440745474641743,
+      "end_ct": -1.5488621978323065,
+      "peak_ct": 1.6820564851369562,
+      "end_yaw": -53.374436062368666,
+      "active6": -3.1440745474641743,
+      "ready_s": 0.0,
+      "ready_rate": 6.730877067794068e-08,
+      "timeout": false,
+      "release_rate": 6.730877067794068e-08,
+      "warnings": 0,
+      "max_tilt": 45.76651549790629
+    }
+  ],
+  "summary": {
+    "forward/0.05": {
+      "yaw_median": 3.816679130034023,
+      "yaw_range": [
+        -4.7253874906330635,
+        14.953626022190425
+      ],
+      "advance_mean": 7.361757027566786,
+      "advance_worst": 0.34496842425481655,
+      "advance_pos": 12,
+      "peak_lateral_median": 1.5450629412583494,
+      "direction_ok": null,
+      "warnings": 0,
+      "tilt_over65": 0
+    },
+    "forward/0.0": {
+      "yaw_median": 2.336896608628331,
+      "yaw_range": [
+        -6.295662677242219,
+        10.89918838160095
+      ],
+      "advance_mean": 9.437863034134326,
+      "advance_worst": 2.2925539195865396,
+      "advance_pos": 12,
+      "peak_lateral_median": 1.5036914737363027,
+      "direction_ok": null,
+      "warnings": 0,
+      "tilt_over65": 0
+    },
+    "turn_left/0.05": {
+      "yaw_median": 73.72756393574383,
+      "yaw_range": [
+        67.50966464296168,
+        77.92639585271874
+      ],
+      "advance_mean": -0.40519762195948306,
+      "advance_worst": -0.6330345208256865,
+      "advance_pos": 0,
+      "peak_lateral_median": 5.558822991727812,
+      "direction_ok": 12,
+      "warnings": 0,
+      "tilt_over65": 0
+    },
+    "turn_left/0.0": {
+      "yaw_median": 73.85392019528152,
+      "yaw_range": [
+        69.23388843403272,
+        76.146551607114
+      ],
+      "advance_mean": -0.3684104620306248,
+      "advance_worst": -0.5777045306006673,
+      "advance_pos": 2,
+      "peak_lateral_median": 5.442183181674251,
+      "direction_ok": 12,
+      "warnings": 0,
+      "tilt_over65": 0
+    },
+    "turn_right/0.05": {
+      "yaw_median": -61.435935442292326,
+      "yaw_range": [
+        -83.34926618797431,
+        -54.675500408806094
+      ],
+      "advance_mean": -2.7790893758940203,
+      "advance_worst": -3.810188637870432,
+      "advance_pos": 1,
+      "peak_lateral_median": 1.5841138974379028,
+      "direction_ok": 12,
+      "warnings": 0,
+      "tilt_over65": 0
+    },
+    "turn_right/0.0": {
+      "yaw_median": -60.73843305011681,
+      "yaw_range": [
+        -80.74411362917999,
+        -53.374436062368666
+      ],
+      "advance_mean": -2.495346720043223,
+      "advance_worst": -3.7332827964126785,
+      "advance_pos": 0,
+      "peak_lateral_median": 1.4956784704369182,
+      "direction_ok": 12,
+      "warnings": 0,
+      "tilt_over65": 0
+    }
+  }
+}

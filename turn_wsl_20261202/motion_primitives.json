@@ -1,0 +1,88 @@
+{
+  "status": "simulation-only; no chained motion or hardware validation",
+  "parameter_order": [
+    "four_finger_group",
+    "four_finger_amplitude_rad",
+    "curl_duty",
+    "thumb_axis_11_offset_rad",
+    "thumb_axis_12_offset_rad",
+    "thumb_axis_11_amplitude_rad",
+    "thumb_axis_12_amplitude_rad",
+    "thumb_phase_cycles",
+    "thumb_axis_12_relative_phase_cycles"
+  ],
+  "period_s": 1.6,
+  "start": "known prone and settled",
+  "thumb_ramp_s": 0.32,
+  "motions": {
+    "forward": {
+      "params": [
+        "cross",
+        0.72,
+        0.38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "duration_s": null,
+      "sim_evidence": "v0.3 unchanged"
+    },
+    "turn_left": {
+      "params": [
+        "thumb_only",
+        0.0,
+        0.38,
+        0.64,
+        0.5,
+        0.4,
+        0.44,
+        0.0,
+        -0.25
+      ],
+      "duration_s": 6.4,
+      "sim_evidence": {
+        "n": 12,
+        "desired": 12,
+        "reverse": 0,
+        "positionswing": 0,
+        "yaw_median": 73.72756393574383,
+        "signed_p25": 71.40764153568766,
+        "angle_min": 67.50966464296168,
+        "angle_max": 77.92639585271874,
+        "med_travel": 5.482047361852203,
+        "warnings": 0,
+        "steep": 0
+      }
+    },
+    "turn_right": {
+      "params": [
+        "thumb_only",
+        0.0,
+        0.38,
+        0.64,
+        0.5,
+        0.4,
+        0.44,
+        0.0,
+        0.25
+      ],
+      "duration_s": 6.4,
+      "sim_evidence": {
+        "n": 12,
+        "desired": 12,
+        "reverse": 0,
+        "positionswing": 2,
+        "yaw_median": -61.435935442292326,
+        "signed_p25": 57.27081356524326,
+        "angle_min": -83.34926618797431,
+        "angle_max": -54.675500408806094,
+        "med_travel": 3.67341546449385,
+        "warnings": 0,
+        "steep": 0
+      }
+    }
+  }
+}
